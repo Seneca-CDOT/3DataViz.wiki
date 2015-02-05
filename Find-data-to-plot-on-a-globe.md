@@ -20,7 +20,7 @@ for the examples of [3D data visualization experiment](http://globe.chromeexperi
 
 ---
 
-### What else available in SEDAC 
+### What else available in SEDAC
 
 In the [website](http://sedac.ciesin.columbia.edu/data/sets/browse), there are also many types of data are available. And type of data is GIS data, csv, GeoTIFF and so on. 
 We can think about using those data for another 3D visualization example.
@@ -42,3 +42,12 @@ Here is available theme
 - Sustainability
 - Urban
 - Water
+
+### Format of data we might want to deal with.
+I have searched many different websites, I found some data which often used in this field.
+- [Esri Grid]
+  Nasa's population data uses this format. Also this is common data format for GIS.
+- [GPX](http://www.topografix.com/gpx_resources.asp)
+  ArcGIS, and Google Earth uses this format to import and plot data onto their GIS web app.
+- [KML, KMZ](https://developers.google.com/kml/documentation/kmzarchives)
+  This is XML format data, developer by Google. They use this format on Google Earth data visualizing.
