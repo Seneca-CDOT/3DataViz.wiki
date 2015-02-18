@@ -15,6 +15,9 @@
 
 There are some scripts available from npm. It is easy to it to test Twitter Streaming API easily.
 
+1. twitter
+https://www.npmjs.com/package/twitter
+
 1. node-tweet-stream
 https://www.npmjs.com/package/node-tweet-stream
 
