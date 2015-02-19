@@ -76,3 +76,9 @@ Pretty much data you can imagine from tweet.
 - retweet info
 - timestamp
 and so on...
+
+##Rate limiting
+https://dev.twitter.com/streaming/overview/connecting
+- If clients attempt to reconnect as often as possible will get rate limitation for while.
+- If clients break a connection and reconnect frequently also get rate limitation.
+- Twitter doesn't make public the specific number of connection attempts which will cause a rate limiting.
