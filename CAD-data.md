@@ -48,3 +48,11 @@ It would convert DWG to other file format like SVG.
 - DWG R13
 - DWG R14
 - DWG 2000
+
+**RealDWG® SDK from Autodesk**
+Autodesk provides a licensed software developer kit called RealDWG. It allows developers to read and write a .dwg or .dxf file format.
+http://usa.autodesk.com/adsk/servlet/index?siteID=123112&id=770257
+
+**Teigha from Open Design Alliance®**
+[Open Design Alliance](https://www.opendesign.com/) also provides a software called [Teigha®](https://www.opendesign.com/the_oda_platform/teigha).
+which allows developers to read and write .dwg/.dxf file format.
