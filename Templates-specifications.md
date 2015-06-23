@@ -1,5 +1,5 @@
 ```
-DynamicGlobe: {
+**DynamicGlobe**: {
 
     minimum: {
        latitude, longitude
@@ -9,7 +9,7 @@ DynamicGlobe: {
     }
 }
 
-GraphsGlobe: {
+**GraphsGlobe**: {
 
     minimum:{
         from: {
