@@ -3,9 +3,9 @@
 
     minimum: {
        latitude, longitude
-    }
+    },
     optional: {
-       timestamp, value
+       timestamp, value, category
     }
 }
 
@@ -18,9 +18,40 @@
         to: {
             latitude, longitude
         }
-    }
+    },
     optional: {
-     timestamp, value, label
+        timestamp, value, label, category
+    }
+}
+
+**CountriesGlobe**: {
+
+    minimum: {
+        countrycode, value
+    },
+    optional: {
+        category, label
+    }
+
+}
+
+**PointsGlobe**: {
+
+    minimum: {
+        latitude, longitude, label
+    },
+    optional: {
+        value, category
+    }
+}
+
+**SpikesGlobe**: {
+
+    minimum: {
+        latitude, longitude, value
+    },
+    optional:{
+        label, category
     }
 }
 ```
