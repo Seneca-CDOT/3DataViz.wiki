@@ -5,7 +5,7 @@
        latitude, longitude
     },
     optional: {
-       timestamp, value, category, label
+       timestamp, value, category
     }
 }
 
