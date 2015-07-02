@@ -38,10 +38,10 @@
 **PointsGlobe**: {
 
     minimum: {
-        latitude, longitude, label
+        latitude, longitude
     },
     optional: {
-        value, category
+        label, value, category
     }
 }
 
