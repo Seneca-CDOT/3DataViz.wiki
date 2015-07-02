@@ -2,10 +2,10 @@
 **DynamicGlobe**: {
 
     minimum: {
-       latitude, longitude
+       latitude, longitude, timestamp
     },
     optional: {
-       timestamp, value, category
+      value, category
     }
 }
 
