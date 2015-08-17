@@ -1,5 +1,5 @@
 ## Documentation
-- [Creating new visualization template](https://github.com/Seneca-CDOT/3DataViz/wiki/Creating-new-visualization-template---Preparation)
+- [Creating new visualization template - Preparation](https://github.com/Seneca-CDOT/3DataViz/wiki/Creating-new-visualization-template---Preparation)
 - [Templates specifications](https://github.com/Seneca-CDOT/3DataViz/wiki/Templates-specifications)
 
 ## Wiki
