@@ -1,4 +1,3 @@
-## How to use the tool.
 http://seneca-cdot.github.io/3DataViz/
 
 #### 1. Choose a data source from options.
