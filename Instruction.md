@@ -30,7 +30,7 @@ When you click visualize button after matching attributes. It will visualize dat
 
 ![Alt text](http://seneca-cdot.github.io/3DataViz/images/demo-4.png)
 
-#### 5. Filter (Category)
+#### 5. Filter data by category
 
 If a template support **category** attribute and user's data has one and those are matched, it will enable category filtering feature.
 When you click the Filter button,
@@ -38,7 +38,7 @@ When you click the Filter button,
 ![Alt text](http://seneca-cdot.github.io/3DataViz/images/demo-5.png)
 
 
-#### 6. Timeline
+#### 6. Look at data over time
 
 If a template support **date** attribute and user's data has time related attribute ( e.g. day, month, year, timestamp ) and those are matched, it will enable timeline feature.
 When you click the TIMELINE button, it will show a timeline bar to interact with.
